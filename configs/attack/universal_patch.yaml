@@ -1,0 +1,6 @@
+epsilon: 0.0313725
+step_size: 0.0078431
+steps: 100
+lambda_task: 1.0
+targeted: true
+patch_size: 64

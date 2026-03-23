@@ -1,0 +1,5 @@
+epsilon: 0.0313725
+step_size: 0.0078431
+steps: 30
+lambda_task: 0.7
+targeted: true
