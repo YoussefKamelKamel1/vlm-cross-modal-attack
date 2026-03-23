@@ -40,12 +40,3 @@ python scripts/run_attack.py --config configs/attack/targeted_swap.yaml
 - Metrics: ASR, CLIP similarity drop, CIDEr/BLEU delta, FID
 - Baselines: FGSM, PGD (vision-only), TextFooler-style text-only
 
-## GitHub Publishing
-After local setup:
-```powershell
-git init
-git add .
-git commit -m "Initial scaffold: cross-modal VLM attack framework"
-# Optional if GitHub CLI is authenticated
-gh repo create vlm-cross-modal-attack --public --source . --remote origin --push
-```
